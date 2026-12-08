@@ -47,5 +47,5 @@ Base URL: `https://PROJECT_ID.supabase.co/rest/v1` (every request sends the head
 
 ## Pull Requests
 
-- Pull Request I created in my partner's repository (merged): ADD_LINK
-- Pull Request I received in this repository (merged): ADD_LINK
+- Pull Request I created in my partner's repository (merged): https://github.com/vistula-team-project-76034-lab/vistula-task-manager-extended/pull/1
+- Pull Request I received in this repository (merged): https://github.com/vistula-team-project-72866/vistula-task-manager-extended/pull/1
