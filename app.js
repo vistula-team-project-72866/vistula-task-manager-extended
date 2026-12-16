@@ -16,6 +16,12 @@ const categoryListEl = document.getElementById('category-list');
 const filterCategory = document.getElementById('filter-category');
 const filterStatus = document.getElementById('filter-status');
 
+const colours = ['#ff0000', '#ffff00', '#ffffff']; // add-colour
+
+function getTaskColour(task) { // add-colour
+  return colours[task.id % colours.length]; // add-colour
+} // add-colour
+
 function showStatus(message, type) {
   statusEl.textContent = message;
   statusEl.className = type || '';
@@ -123,6 +129,8 @@ function renderTasks() {
     const item = document.createElement('div');
     item.className = 'task-item' + (task.completed ? ' completed' : '');
     item.dataset.id = task.id;
+
+    item.style.backgroundColor = getTaskColour(task); // add-colour
 
     const title = document.createElement('div');
     title.className = 'task-title';
